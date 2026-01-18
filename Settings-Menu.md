@@ -196,6 +196,27 @@ Select from pre-configured layouts:
 ### Preset Editor
 Press `e` on any preset to open the full **[Preset Builder](Preset-Builder.md)**
 
+![Preset Editor](https://raw.githubusercontent.com/marcoxyz123/mbtop/main/Img/settings-menu-preset-editor.png)
+
+The Preset Editor provides complete layout control:
+
+| Section | Options |
+|---------|---------|
+| **Name** | Custom preset name |
+| **Top Panels** | CPU, GPU, PWR enable/disable |
+| **Positions** | Top/Bottom for each panel |
+| **Middle Panels** | MEM (Horizontal/Vertical), NET, PROC |
+| **Style** | Proc position (Left/Right), Size (Wide/Normal), Block/TTY |
+
+#### Live Preview
+The right side shows real-time layout preview as you change settings.
+
+### Result: Bottom Panel Configuration
+
+![Bottom Panels Result](https://raw.githubusercontent.com/marcoxyz123/mbtop/main/Img/settings-preset-bottom-cpu-gpu-per.png)
+
+*Example showing CPU, GPU, and PWR panels all positioned at the bottom of the screen, with MEM, NET, and PROC panels filling the top area.*
+
 ---
 
 ## Settings Flow
