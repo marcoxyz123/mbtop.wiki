@@ -1,7 +1,7 @@
 # MBTOP Wiki
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marcoxyz123/mbtop/main/Img/logo-mbtop.png" alt="MBTOP Logo" width="400">
+  <img src="https://raw.githubusercontent.com/marcoxyz123/mbtop/main/Img/logo.png" alt="MBTOP Logo" width="400">
 </p>
 
 **MBTOP** (Mac BTOP) is the most advanced terminal-based system monitor for Apple Silicon Macs, featuring comprehensive GPU, Neural Engine, and power monitoring.
