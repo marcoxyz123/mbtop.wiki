@@ -6,6 +6,7 @@ The MBTOP Settings Menu provides comprehensive control over every aspect of the 
 
 ## Navigation
 
+### Keyboard Navigation
 | Key | Action |
 |-----|--------|
 | `Tab` / `Shift+Tab` | Navigate between categories |
@@ -13,6 +14,20 @@ The MBTOP Settings Menu provides comprehensive control over every aspect of the 
 | `←` / `→` | Change option values |
 | `Enter` | Toggle/Edit/Select |
 | `Esc` | Close menu |
+
+### Mouse Support (v1.6.0+)
+MBTOP features **full mouse support** for the Settings Menu:
+
+| Action | Effect |
+|--------|--------|
+| **Click tabs** | Switch between System, Appearance, Panels, Presets |
+| **Click options** | Select and toggle settings |
+| **Click ◀/▶ arrows** | Adjust slider values |
+| **Click dropdown items** | Select from dropdown menus |
+| **Click [×] buttons** | Close dialogs |
+| **Scroll** | Navigate long option lists |
+
+> **Tip**: The Settings Menu is fully usable with mouse-only navigation - no keyboard required!
 
 ---
 
@@ -85,6 +100,13 @@ graph TB
 | Option | Values | Description |
 |--------|--------|-------------|
 | **Save on Exit** | On/Off | Auto-save settings on exit |
+
+### Multi Instance
+| Option | Values | Description |
+|--------|--------|-------------|
+| **Prevent AutoSave** | On/Off | Prevent this instance from saving config on exit |
+
+> **Tip**: Enable `Prevent AutoSave` on secondary instances to avoid configuration conflicts. See **[Multi Instance Support](Multi-Instance-Support.md)** for details.
 
 ### Advanced
 | Option | Values | Description |

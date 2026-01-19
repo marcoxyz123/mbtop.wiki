@@ -72,8 +72,9 @@ mindmap
 ### Configuration
 | Page | Description |
 |------|-------------|
-| **[Settings Menu](Settings-Menu.md)** | Complete settings reference |
+| **[Settings Menu](Settings-Menu.md)** | Complete settings reference with full mouse support |
 | **[Preset Builder](Preset-Builder.md)** | Layout customization guide |
+| **[Multi Instance Support](Multi-Instance-Support.md)** | Run multiple instances safely |
 | **[Themes](Themes.md)** | Theme selection and customization |
 
 ### Panels
