@@ -208,13 +208,21 @@ flowchart TB
 
 ---
 
-## Contributing
+## Development
 
-See **[Contributing Guide](Contributing.md)** for:
-- Code style guidelines
-- Pull request process
-- Issue reporting
-- Feature requests
+### For Contributors
+
+| Page                                        | Description                                          |
+|---------------------------------------------|------------------------------------------------------|
+| **[Contributing Guide](Contributing.md)**   | Programming patterns, code style, submission process |
+| **[Sample CLAUDE.md](Sample-CLAUDE-md.md)** | Template for Claude Code users                       |
+
+### Technical References
+
+| Page                                                            | Description                      |
+|-----------------------------------------------------------------|----------------------------------|
+| **[Safe Utilities](../docs/safe-utilities.md)**                 | Exception-free utility functions |
+| **[Stability Improvements](../docs/stability-improvements.md)** | Recent stability enhancements    |
 
 ---
 
