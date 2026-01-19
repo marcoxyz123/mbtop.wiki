@@ -65,35 +65,35 @@ mindmap
 ### Getting Started
 | Page | Description |
 |------|-------------|
-| **[Installation](Installation.md)** | Build and install instructions |
-| **[Quick Start](Quick-Start.md)** | First-time user guide |
-| **[Keyboard Shortcuts](Keyboard-Shortcuts.md)** | All hotkeys reference |
+| **[Installation](Installation)** | Build and install instructions |
+| **[Quick Start](Quick-Start)** | First-time user guide |
+| **[Keyboard Shortcuts](Keyboard-Shortcuts)** | All hotkeys reference |
 
 ### Configuration
 | Page | Description |
 |------|-------------|
-| **[Settings Menu](Settings-Menu.md)** | Complete settings reference with full mouse support |
-| **[Preset Builder](Preset-Builder.md)** | Layout customization guide |
-| **[Multi Instance Support](Multi-Instance-Support.md)** | Run multiple instances safely |
-| **[Themes](Themes.md)** | Theme selection and customization |
+| **[Settings Menu](Settings-Menu)** | Complete settings reference with full mouse support |
+| **[Preset Builder](Preset-Builder)** | Layout customization guide |
+| **[Multi Instance Support](Multi-Instance-Support)** | Run multiple instances safely |
+| **[Themes](Themes)** | Theme selection and customization |
 
 ### Panels
 | Page | Description |
 |------|-------------|
-| **[CPU Panel](Panel-CPU.md)** | CPU monitoring features |
-| **[GPU Panel](Panel-GPU.md)** | Apple Silicon GPU monitoring |
-| **[PWR Panel](Panel-PWR.md)** | Power consumption tracking |
-| **[MEM Panel](Panel-MEM.md)** | Memory and disk usage |
-| **[NET Panel](Panel-NET.md)** | Network monitoring |
-| **[PROC Panel](Panel-PROC.md)** | Process management |
+| **[CPU Panel](Panel-CPU)** | CPU monitoring features |
+| **[GPU Panel](Panel-GPU)** | Apple Silicon GPU monitoring |
+| **[PWR Panel](Panel-PWR)** | Power consumption tracking |
+| **[MEM Panel](Panel-MEM)** | Memory and disk usage |
+| **[NET Panel](Panel-NET)** | Network monitoring |
+| **[PROC Panel](Panel-PROC)** | Process management |
 
 ### Apple Silicon
 | Page | Description |
 |------|-------------|
-| **[Apple Silicon Features](Apple-Silicon.md)** | M1/M2/M3/M4 specific features |
-| **[GPU Monitoring](GPU-Monitoring.md)** | Detailed GPU metrics |
-| **[Neural Engine](Neural-Engine.md)** | ANE monitoring |
-| **[Power Management](Power-Management.md)** | Power efficiency tracking |
+| **[Apple Silicon Features](Apple-Silicon)** | M1/M2/M3/M4 specific features |
+| **[GPU Monitoring](GPU-Monitoring)** | Detailed GPU metrics |
+| **[Neural Engine](Neural-Engine)** | ANE monitoring |
+| **[Power Management](Power-Management)** | Power efficiency tracking |
 
 ---
 
@@ -214,15 +214,15 @@ flowchart TB
 
 | Page                                        | Description                                          |
 |---------------------------------------------|------------------------------------------------------|
-| **[Contributing Guide](Contributing.md)**   | Programming patterns, code style, submission process |
-| **[Sample CLAUDE.md](Sample-CLAUDE-md.md)** | Template for Claude Code users                       |
+| **[Contributing Guide](Contributing)**   | Programming patterns, code style, submission process |
+| **[Sample CLAUDE.md](Sample-CLAUDE-md)** | Template for Claude Code users                       |
 
 ### Technical References
 
-| Page                                                            | Description                      |
-|-----------------------------------------------------------------|----------------------------------|
-| **[Safe Utilities](../docs/safe-utilities.md)**                 | Exception-free utility functions |
-| **[Stability Improvements](../docs/stability-improvements.md)** | Recent stability enhancements    |
+| Page | Description |
+|------|-------------|
+| **[Safe Utilities](https://github.com/marcoxyz123/mbtop/blob/main/docs/safe-utilities.md)** | Exception-free utility functions |
+| **[Stability Improvements](https://github.com/marcoxyz123/mbtop/blob/main/docs/stability-improvements.md)** | Recent stability enhancements |
 
 ---
 
