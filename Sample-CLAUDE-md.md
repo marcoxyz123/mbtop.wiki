@@ -11,12 +11,11 @@ This is a template CLAUDE.md file for contributors using Claude Code with the mb
 
 **mbtop** is a macOS system monitor with Apple Silicon support, written in C++23. Fork of btop with extensive enhancements for macOS-specific metrics including GPU, Neural Engine, and power monitoring.
 
-## Repositories
+## Repository
 
-| Remote | URL | Purpose |
-|--------|-----|---------|
-| gitlab | https://gitlab.berger.sx/mac/mbtop.git | Primary development |
-| github | https://github.com/marcoxyz123/mbtop.git | Public releases |
+| Remote | URL |
+|--------|-----|
+| github | https://github.com/marcoxyz123/mbtop.git |
 
 ## Critical Rules
 
@@ -107,20 +106,17 @@ safeVal(map, key, fallback)     // Map lookup with logging
 # Check status before work
 git status && git branch
 
-# Work on main branch (small team)
+# Work on main branch
 git add -A
 git commit -m "type(scope): description"
 
-# Push to primary (GitLab)
-git push gitlab main
-
-# Push to public (GitHub) for releases
-git push github main
+# Push to GitHub
+git push origin main
 \`\`\`
 
 ## Do NOT
 
-- Create packages locally (use GitLab CI/CD)
+- Create packages locally (use CI/CD pipeline)
 - Use throwing standard library functions
 - Access containers without bounds checking
 - Modify shared state without synchronization
@@ -141,7 +137,7 @@ git push github main
 
 When adapting this template for your fork or similar projects:
 
-1. **Update repository URLs** - Replace with your own GitLab/GitHub remotes
+1. **Update repository URLs** - Replace with your own repository remotes
 2. **Adjust key files** - List the most important files in your codebase
 3. **Modify build commands** - Match your build system (make, cmake, etc.)
 4. **Add project-specific rules** - Include any unique patterns or constraints
