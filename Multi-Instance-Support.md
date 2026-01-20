@@ -1,6 +1,8 @@
 # Multi Instance Support
 
-MBTOP v1.6.1 introduces **Multi Instance Support**, allowing you to run multiple mbtop instances simultaneously without configuration conflicts.
+MBTOP v1.6.1 introduced **Multi Instance Support**, allowing you to run multiple mbtop instances simultaneously without configuration conflicts.
+
+**New in v1.6.3**: Visual instance indicators (P/S) in panel headers show at a glance which instance can save settings.
 
 ---
 
@@ -114,6 +116,19 @@ When `prevent_autosave = True`:
 
 ### Read-Only Indicator
 When Prevent AutoSave is enabled, you may see a brief notification that the instance is in read-only mode.
+
+### Instance Indicator (v1.6.3+)
+
+Each panel header now displays an instance indicator showing whether settings can be saved:
+
+| Indicator | Meaning | Description |
+|-----------|---------|-------------|
+| **(P)** | Primary | Settings **will be saved** on exit |
+| **(S)** | Secondary | Read-only mode, settings **will not be saved** |
+
+![Instance Indicator](https://raw.githubusercontent.com/marcoxyz123/mbtop/main/Img/MultiInstance-Indicator.png)
+
+This visual indicator helps you immediately identify which instance is your "primary" (where configuration changes persist) and which instances are "secondary" (read-only).
 
 ---
 
